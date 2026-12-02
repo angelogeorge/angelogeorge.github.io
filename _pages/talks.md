@@ -31,6 +31,9 @@ nav_order: 4
 
 ## Contributed Oral Talks
 
+- *Environment, Structure and the Stellar IMF with PFS Galaxy Evolution.*
+  **PFS Galaxy Evolution Meeting**, Institute for Cosmic Ray Research (ICRR),
+  University of Tokyo, Kashiwa, Japan, November 2026.
 - *From Structural Growth to Quenching: Bulge–Disk Decomposition Across Cosmic
   Time and the Local Resolved ISM.*
   **[12th Galaxy Evolution Workshop](https://sites.google.com/view/12th-galaxy-evolution-workshop/)**,
